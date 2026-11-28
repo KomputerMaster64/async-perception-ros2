@@ -232,3 +232,4 @@ datasets/raw/
 datasets/bags/
 *.mcap
 
+.DS_Store
