@@ -1,0 +1,28 @@
+name: async_perception_ros2
+channels:
+  - https://prefix.dev/robostack-jazzy
+  - conda-forge
+  - nodefaults
+dependencies:
+  # Core ROS 2 Jazzy desktop (rclpy, rviz2, tf2_ros, sensor_msgs, geometry_msgs, ros2cli)
+  - ros-jazzy-desktop
+  # rosbag2 + MCAP storage plugin + Python writer/reader bindings
+  - ros-jazzy-rosbag2
+  - ros-jazzy-rosbag2-py
+  - ros-jazzy-rosbag2-storage-mcap
+  # Image & transport utilities
+  - ros-jazzy-cv-bridge
+  - ros-jazzy-image-transport
+  # Native osx-arm64 build toolchain for colcon
+  - compilers
+  - cmake
+  - pkg-config
+  - make
+  - ninja
+  - colcon-common-extensions
+  - rosdep
+  # Dataset conversion & numerical geometry dependencies
+  - numpy
+  - opencv
+  - pillow
+  - scipy

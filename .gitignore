@@ -226,3 +226,9 @@ __marimo__/
 build/
 install/
 log/
+
+# Local downloaded BOP datasets & generated rosbags (keep datasets/sample_seq_ci/ tracked)
+datasets/raw/
+datasets/bags/
+*.mcap
+
