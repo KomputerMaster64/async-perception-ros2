@@ -26,3 +26,8 @@ dependencies:
   - opencv
   - pillow
   - scipy
+  # FastAPI / Pydantic wire schemas & local mock inference server
+  - fastapi
+  - uvicorn
+  - pydantic
+  - python-multipart
